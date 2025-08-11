@@ -12,7 +12,7 @@ redirect_from:
 <strong> As of Fall 2024, I am on the faculty job market. <br>
 [<a href="/files/cv.pdf">CV</a>, <a href="/files/research_statement.pdf">Research Statement</a>]</strong> -->
 
-I will be starting as an Assistant Professor in the CSE department at NYU in Fall 2026.
+I will be starting as an Assistant Professor in the CSE department at NYU in Fall 2026, but until then, I will be researching Rust and supply-chain security at the <a href="https://betterbytes.org/">Better Bytes Foundation</a>.
 I completed my PhD at University of California San Diego advised by <a href="https://cseweb.ucsd.edu//~dstefan/">Deian Stefan</a>
  and <a href="https://cseweb.ucsd.edu/~savage/"> Stefan Savage</a>. 
 
