@@ -15,6 +15,7 @@ redirect_from:
 <strong>
 I am recruiting PhD students for the ’25-’26 admissions cycle.     
 If you're interested in hacking on low-level security problems and bringing formal methods to real-world production systems, <a href="https://cs.nyu.edu/dynamic/phd/admissions/"> apply here </a>.
+If you're serious about working with me, shoot me an <a href="mailto:e.johnson@nyu.edu"> email </a>!
 </strong>
 
 I will be starting as an Assistant Professor in the CSE department at NYU in Fall 2026, but until then, I will be researching Rust and supply-chain security at the <a href="https://betterbytes.org/">Better Bytes Foundation</a>.
