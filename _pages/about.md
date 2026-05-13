@@ -32,7 +32,7 @@ I completed my PhD at University of California San Diego advised by <a href="htt
 <a id="students"></a>
 <h2>Students</h2>
 - <a href="https://giopdev.github.io/">Giovanni Paladino</a> (PhD)
-- Ryan Fanchiotti (PhD)
+- <a href="https://ryanfanchiotti.github.io/">Ryan Fanchiotti</a> (PhD)
 - <a href="https://s00.xyz/">Stefan Weigl-Bosker</a> (Undergraduate)
 
 
