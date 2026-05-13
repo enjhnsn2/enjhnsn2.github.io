@@ -185,22 +185,22 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
   unpublished: 
-    output: true
+    output: false
     permalink: /:collection/:path/
   awards:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 

@@ -12,11 +12,11 @@ redirect_from:
 <strong> As of Fall 2024, I am on the faculty job market. <br>
 [<a href="/files/cv.pdf">CV</a>, <a href="/files/research_statement.pdf">Research Statement</a>]</strong> -->
 
-<strong>
+<!-- <strong>
 I am recruiting PhD students for the ’25-’26 admissions cycle.     
 If you're interested in hacking on low-level security problems and bringing formal methods to real-world production systems, <a href="https://cs.nyu.edu/dynamic/phd/admissions/"> apply here </a>.
 If you're serious about working with me, shoot me an <a href="mailto:e.johnson@nyu.edu"> email </a>!
-</strong>
+</strong> -->
 
 I will be starting as an Assistant Professor in the CSE department at NYU in Fall 2026, but until then, I will be researching Rust and supply-chain security at the <a href="https://betterbytes.org/">Better Bytes Foundation</a>.
 I completed my PhD at University of California San Diego advised by <a href="https://cseweb.ucsd.edu//~dstefan/">Deian Stefan</a>
@@ -29,6 +29,13 @@ I completed my PhD at University of California San Diego advised by <a href="htt
 
 {% include base_path %}
 
+<a id="students"></a>
+<h2>Students</h2>
+- <a href="https://giopdev.github.io/">Giovanni Paladino</a> (PhD)
+- Ryan Fanchiotti (PhD)
+- <a href="https://s00.xyz/">Stefan Weigl-Bosker</a> (Undergraduate)
+
+
 
 
 <a id="publications"></a> 
@@ -39,6 +46,8 @@ I completed my PhD at University of California San Diego advised by <a href="htt
 {% endfor %}
 
 
-
+<a id="teaching"></a>
+<h2>Teaching</h2>
+<strong>Fall 2026</strong> -  CS-GY 6813/CS-UY 3923 Information Security & Privacy. 
 
 
