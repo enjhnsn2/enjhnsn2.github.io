@@ -48,6 +48,7 @@ My research focuses on solving hard security problems in real-world systems usin
 
 <a id="teaching"></a>
 <h2>Teaching</h2>
-<strong>Fall 2026</strong> -  CS-GY 6813/CS-UY 3923 Information Security & Privacy. 
+<strong>Fall 2026</strong> -  CS-GY 6813/CS-UY 3923 Information Security & Privacy. <br>
+<strong>Fall 2024</strong> -  CSE 291 Building Secure Systems with Rust (co-taught, UCSD). 
 
 
