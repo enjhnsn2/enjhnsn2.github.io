@@ -17,6 +17,8 @@ ASPLOS 25
 [ 
 <a href="https://dl.acm.org/doi/pdf/10.1145/3669940.3707249">paper</a>
  | 
+<a href="https://github.com/UT-Security/seguecg-root">code</a>
+ | 
 <a href="/files/colorguard.bib.html">bibtex</a>
 ]
 </td>
